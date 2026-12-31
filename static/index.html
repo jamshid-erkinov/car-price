@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Used car price</title>
+<meta name="theme-color" content="#22262b">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section class="road">
+  <header><h1 data-t="head"></h1><nav><button data-lang="en">EN</button><button data-lang="ru">RU</button><button data-lang="uz">UZ</button></nav></header>
+  <div class="car" aria-live="polite">
+    <svg viewBox="0 0 400 170" aria-hidden="true"><path d="M92 60 118 16q6-10 18-10h128q12 0 18 10l26 44q34 6 40 26v44q0 10-10 10H62q-10 0-10-10V86q6-20 40-26z" fill="#c8102e"/><path d="M112 58 132 24q4-6 11-6h114q7 0 11 6l20 34z" fill="#13212e"/><path d="M150 24h30l-22 30h-28z" fill="#fff" opacity=".12"/><path d="M52 92h296v-6q-6-20-40-26H92q-34 6-40 26z" fill="#e0243f"/><rect x="62" y="80" width="52" height="20" rx="8" fill="#ffe9a8"/><rect x="286" y="80" width="52" height="20" rx="8" fill="#ffe9a8"/><path d="M60 138h44v20q0 8-8 8H68q-8 0-8-8zM296 138h44v20q0 8-8 8h-28q-8 0-8-8z" fill="#0c0e11"/></svg>
+    <p id="plate"></p>
+  </div>
+  <p id="range"></p>
+</section>
+<main>
+  <form id="form">
+    <div class="two"><label><span data-t="make"></span><select name="make"></select></label><label><span data-t="model"></span><select name="model"></select></label>
+    <label><span data-t="fuel"></span><select name="fuel"></select></label><label><span data-t="gearbox"></span><select name="automatic"></select></label></div>
+    <label class="line"><span data-t="year"></span><input type="range" name="year" min="2005" max="2026" value="2020"><output></output></label>
+    <label class="line"><span data-t="miles"></span><input type="range" name="miles" min="0" max="150000" step="1000" value="40000"><output></output></label>
+    <label class="line"><span data-t="power"></span><input type="range" name="power" min="40" max="800"><output></output></label>
+  </form>
+  <footer><p data-t="line"></p><button id="more" data-t="more"></button></footer>
+</main>
+<dialog id="details"><div>
+  <button class="x" data-close data-aria="close">×</button>
+  <h2 data-t="more"></h2><div id="notes"></div>
+  <p class="by">Jamshid Erkinov · <a href="https://jamshidbek-ml.work/">jamshidbek-ml.work</a></p>
+</div></dialog>
+<script src="text.js"></script><script src="i18n.js"></script><script src="app.js"></script>
+</body>
+</html>
